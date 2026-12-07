@@ -1,0 +1,301 @@
+product_id,product_name,category,unit_price
+1,Ravi Mouse Classic,Electronics,7780.0
+2,Rawal Keyboard Classic,Electronics,41280.0
+3,Kohinoor LED Monitor Max,Electronics,21270.0
+4,Saba Keyboard Pro,Electronics,37600.0
+5,Noor USB-C Charger Max,Electronics,23620.0
+6,Noor Bluetooth Speaker Pro,Electronics,31660.0
+7,Rawal Smart Watch Classic,Electronics,4160.0
+8,Bahar Smart Watch Max,Electronics,13170.0
+9,Noor USB-C Charger Classic,Electronics,7080.0
+10,Chenab Power Bank Plus,Electronics,24160.0
+11,Saba Power Bank Plus,Electronics,9520.0
+12,Ravi Keyboard Plus,Electronics,11260.0
+13,Sitara LED Monitor Pro,Electronics,21930.0
+14,Ravi USB-C Charger Classic,Electronics,39320.0
+15,Sitara Keyboard Lite,Electronics,2350.0
+16,Chenab Mouse Lite,Electronics,10700.0
+17,Saba Mouse Lite,Electronics,24820.0
+18,Margalla Mouse Lite,Electronics,40630.0
+19,Sitara Wireless Earbuds Plus,Electronics,12140.0
+20,Saba USB-C Charger Pro,Electronics,41930.0
+21,Margalla Bluetooth Speaker Classic,Electronics,12150.0
+22,Ravi Mouse Pro,Electronics,44590.0
+23,Sitara USB-C Charger Plus,Electronics,24110.0
+24,Margalla Mouse Pro,Electronics,25170.0
+25,Bahar Smart Watch Plus,Electronics,9310.0
+26,Rawal Wireless Earbuds Plus,Electronics,2140.0
+27,Noor Mouse Max,Electronics,7500.0
+28,Sitara LED Monitor Lite,Electronics,38040.0
+29,Saba Bluetooth Speaker Classic,Electronics,4880.0
+30,Kohinoor Smart Watch Pro,Electronics,30910.0
+31,Noor LED Monitor Pro,Electronics,23460.0
+32,Saba LED Monitor Max,Electronics,5600.0
+33,Noor Power Bank Plus,Electronics,10700.0
+34,Kohinoor Power Bank Plus,Electronics,34670.0
+35,Noor USB-C Charger Lite,Electronics,34010.0
+36,Sitara Power Bank Lite,Electronics,23160.0
+37,Noor Power Bank Max,Electronics,26610.0
+38,Bahar Wireless Earbuds Classic,Electronics,35970.0
+39,Sitara LED Monitor Plus,Electronics,14140.0
+40,Bahar Mouse Lite,Electronics,19400.0
+41,Indus LED Monitor Plus,Electronics,39470.0
+42,Chenab Bluetooth Speaker Classic,Electronics,27470.0
+43,Saba Keyboard Lite,Electronics,23870.0
+44,Margalla Smart Watch Classic,Electronics,18550.0
+45,Noor Mouse Classic,Electronics,27330.0
+46,Chenab LED Monitor Max,Electronics,7350.0
+47,Sitara Power Bank Lite,Electronics,38070.0
+48,Noor Bluetooth Speaker Lite,Electronics,25340.0
+49,Chenab Bluetooth Speaker Lite,Electronics,4070.0
+50,Margalla Power Bank Max,Electronics,9340.0
+51,Ravi Handbag Max,Fashion,11550.0
+52,Ravi Polo Shirt Classic,Fashion,5370.0
+53,Bahar Shawl Pro,Fashion,11320.0
+54,Indus Lawn Suit Pro,Fashion,1620.0
+55,Sitara Shawl Lite,Fashion,11340.0
+56,Kohinoor Sneakers Max,Fashion,2580.0
+57,Noor Kurta Plus,Fashion,10260.0
+58,Rawal Shawl Pro,Fashion,5090.0
+59,Chenab Handbag Plus,Fashion,4950.0
+60,Noor Kurta Lite,Fashion,8950.0
+61,Saba Lawn Suit Classic,Fashion,11340.0
+62,Rawal Shawl Max,Fashion,4690.0
+63,Bahar Polo Shirt Max,Fashion,7430.0
+64,Saba Lawn Suit Plus,Fashion,7270.0
+65,Sitara Jeans Plus,Fashion,10210.0
+66,Margalla Shawl Max,Fashion,3640.0
+67,Chenab Lawn Suit Max,Fashion,6380.0
+68,Margalla Lawn Suit Plus,Fashion,10480.0
+69,Ravi Chappal Plus,Fashion,6350.0
+70,Ravi Handbag Classic,Fashion,8310.0
+71,Bahar Lawn Suit Max,Fashion,7010.0
+72,Sitara Sneakers Pro,Fashion,5780.0
+73,Kohinoor Lawn Suit Pro,Fashion,10540.0
+74,Noor Chappal Max,Fashion,6350.0
+75,Kohinoor Handbag Pro,Fashion,7700.0
+76,Noor Kurta Max,Fashion,6000.0
+77,Noor Jeans Plus,Fashion,2070.0
+78,Bahar Polo Shirt Classic,Fashion,3090.0
+79,Margalla Kurta Lite,Fashion,3740.0
+80,Indus Chappal Pro,Fashion,11580.0
+81,Sitara Sneakers Max,Fashion,10240.0
+82,Chenab Jeans Plus,Fashion,3730.0
+83,Sitara Jeans Lite,Fashion,4460.0
+84,Kohinoor Jeans Lite,Fashion,8670.0
+85,Noor Sneakers Max,Fashion,2170.0
+86,Chenab Sneakers Pro,Fashion,8980.0
+87,Ravi Sneakers Plus,Fashion,10760.0
+88,Margalla Handbag Lite,Fashion,6860.0
+89,Chenab Polo Shirt Classic,Fashion,5920.0
+90,Bahar Jeans Max,Fashion,9520.0
+91,Noor Handbag Lite,Fashion,840.0
+92,Margalla Shawl Plus,Fashion,6680.0
+93,Chenab Sneakers Plus,Fashion,10140.0
+94,Noor Sneakers Plus,Fashion,10180.0
+95,Bahar Kurta Plus,Fashion,8130.0
+96,Sitara Shawl Plus,Fashion,11240.0
+97,Indus Sneakers Plus,Fashion,5080.0
+98,Saba Handbag Plus,Fashion,2730.0
+99,Margalla Shawl Lite,Fashion,1880.0
+100,Ravi Shawl Max,Fashion,11300.0
+101,Ravi Table Lamp Lite,Home,2280.0
+102,Kohinoor Wall Clock Classic,Home,12690.0
+103,Indus Non-stick Pan Lite,Home,7510.0
+104,Noor Bedsheet Set Lite,Home,14210.0
+105,Ravi Pressure Cooker Plus,Home,7610.0
+106,Rawal Non-stick Pan Lite,Home,6550.0
+107,Margalla Table Lamp Max,Home,6650.0
+108,Bahar Cushion Cover Pro,Home,1890.0
+109,Indus Wall Clock Pro,Home,3940.0
+110,Margalla Pressure Cooker Plus,Home,13510.0
+111,Kohinoor Cushion Cover Plus,Home,970.0
+112,Sitara Non-stick Pan Lite,Home,7410.0
+113,Sitara Wall Clock Lite,Home,3310.0
+114,Kohinoor Cushion Cover Max,Home,9550.0
+115,Noor Pressure Cooker Classic,Home,5600.0
+116,Ravi Table Lamp Lite,Home,980.0
+117,Rawal Cushion Cover Pro,Home,2010.0
+118,Sitara Table Lamp Max,Home,2280.0
+119,Kohinoor Table Lamp Plus,Home,2670.0
+120,Saba Non-stick Pan Pro,Home,7380.0
+121,Ravi Table Lamp Classic,Home,13020.0
+122,Chenab Wall Clock Max,Home,5950.0
+123,Indus Wall Clock Lite,Home,6680.0
+124,Margalla Cushion Cover Classic,Home,4600.0
+125,Sitara Bedsheet Set Plus,Home,11560.0
+126,Sitara Table Lamp Classic,Home,4490.0
+127,Noor Wall Clock Lite,Home,6150.0
+128,Sitara Table Lamp Plus,Home,2840.0
+129,Rawal Table Lamp Plus,Home,3790.0
+130,Sitara Wall Clock Plus,Home,6910.0
+131,Kohinoor Wall Clock Classic,Home,14010.0
+132,Sitara Cushion Cover Plus,Home,4560.0
+133,Rawal Bedsheet Set Pro,Home,14420.0
+134,Kohinoor Bedsheet Set Pro,Home,2180.0
+135,Saba Cushion Cover Classic,Home,9180.0
+136,Indus Wall Clock Max,Home,1010.0
+137,Saba Cushion Cover Lite,Home,13540.0
+138,Chenab Non-stick Pan Lite,Home,12260.0
+139,Indus Table Lamp Plus,Home,7230.0
+140,Indus Pressure Cooker Lite,Home,10170.0
+141,Rawal Wall Clock Pro,Home,12180.0
+142,Chenab Table Lamp Pro,Home,760.0
+143,Kohinoor Wall Clock Max,Home,1480.0
+144,Margalla Table Lamp Lite,Home,11710.0
+145,Sitara Pressure Cooker Plus,Home,990.0
+146,Ravi Table Lamp Lite,Home,10990.0
+147,Bahar Table Lamp Plus,Home,10920.0
+148,Margalla Bedsheet Set Pro,Home,13310.0
+149,Saba Table Lamp Lite,Home,7940.0
+150,Saba Bedsheet Set Plus,Home,12850.0
+151,Ravi Green Tea Max,Grocery,2460.0
+152,Indus Basmati Rice 5kg Classic,Grocery,840.0
+153,Kohinoor Cooking Oil 3L Max,Grocery,3770.0
+154,Indus Green Tea Pro,Grocery,3090.0
+155,Ravi Honey 500g Pro,Grocery,460.0
+156,Ravi Green Tea Pro,Grocery,3630.0
+157,Saba Cooking Oil 3L Max,Grocery,820.0
+158,Indus Spice Box Plus,Grocery,1930.0
+159,Ravi Dates 1kg Plus,Grocery,430.0
+160,Rawal Basmati Rice 5kg Plus,Grocery,3900.0
+161,Noor Basmati Rice 5kg Classic,Grocery,2620.0
+162,Ravi Green Tea Plus,Grocery,1640.0
+163,Noor Cooking Oil 3L Plus,Grocery,490.0
+164,Rawal Spice Box Max,Grocery,590.0
+165,Saba Cooking Oil 3L Classic,Grocery,3410.0
+166,Noor Cooking Oil 3L Plus,Grocery,2710.0
+167,Saba Spice Box Classic,Grocery,2560.0
+168,Ravi Honey 500g Max,Grocery,3960.0
+169,Chenab Spice Box Max,Grocery,3300.0
+170,Sitara Green Tea Lite,Grocery,2210.0
+171,Indus Dates 1kg Plus,Grocery,1500.0
+172,Chenab Green Tea Max,Grocery,670.0
+173,Bahar Honey 500g Max,Grocery,2190.0
+174,Margalla Honey 500g Max,Grocery,3500.0
+175,Sitara Cooking Oil 3L Classic,Grocery,1220.0
+176,Indus Spice Box Classic,Grocery,380.0
+177,Margalla Green Tea Pro,Grocery,2180.0
+178,Indus Spice Box Lite,Grocery,1380.0
+179,Noor Green Tea Plus,Grocery,2750.0
+180,Indus Spice Box Pro,Grocery,2160.0
+181,Saba Green Tea Pro,Grocery,3300.0
+182,Indus Green Tea Pro,Grocery,1440.0
+183,Kohinoor Cooking Oil 3L Plus,Grocery,560.0
+184,Rawal Spice Box Plus,Grocery,610.0
+185,Sitara Honey 500g Pro,Grocery,650.0
+186,Kohinoor Spice Box Lite,Grocery,2300.0
+187,Kohinoor Basmati Rice 5kg Classic,Grocery,2350.0
+188,Noor Green Tea Lite,Grocery,1670.0
+189,Kohinoor Spice Box Max,Grocery,3670.0
+190,Rawal Green Tea Max,Grocery,2940.0
+191,Ravi Cooking Oil 3L Classic,Grocery,1580.0
+192,Noor Cooking Oil 3L Max,Grocery,3780.0
+193,Sitara Green Tea Max,Grocery,1620.0
+194,Margalla Basmati Rice 5kg Max,Grocery,750.0
+195,Saba Green Tea Pro,Grocery,2520.0
+196,Margalla Green Tea Pro,Grocery,2450.0
+197,Ravi Green Tea Classic,Grocery,3190.0
+198,Chenab Honey 500g Lite,Grocery,3000.0
+199,Bahar Green Tea Max,Grocery,1120.0
+200,Ravi Honey 500g Max,Grocery,3740.0
+201,Ravi Perfume Lite,Beauty,3940.0
+202,Chenab Face Wash Pro,Beauty,1260.0
+203,Sitara Face Wash Lite,Beauty,7260.0
+204,Bahar Lipstick Lite,Beauty,6780.0
+205,Saba Perfume Classic,Beauty,5360.0
+206,Saba Sunblock Pro,Beauty,2610.0
+207,Noor Lipstick Pro,Beauty,6400.0
+208,Ravi Moisturiser Classic,Beauty,7800.0
+209,Kohinoor Sunblock Pro,Beauty,1150.0
+210,Margalla Hair Oil Lite,Beauty,8390.0
+211,Noor Face Wash Max,Beauty,1910.0
+212,Chenab Face Wash Classic,Beauty,7200.0
+213,Sitara Moisturiser Pro,Beauty,4640.0
+214,Bahar Sunblock Lite,Beauty,4050.0
+215,Saba Face Wash Max,Beauty,6330.0
+216,Sitara Perfume Max,Beauty,7990.0
+217,Kohinoor Sunblock Classic,Beauty,3590.0
+218,Sitara Moisturiser Max,Beauty,1020.0
+219,Bahar Perfume Classic,Beauty,7630.0
+220,Saba Face Wash Classic,Beauty,2940.0
+221,Sitara Face Wash Lite,Beauty,5920.0
+222,Bahar Face Wash Plus,Beauty,3020.0
+223,Rawal Face Wash Lite,Beauty,4810.0
+224,Saba Perfume Max,Beauty,3160.0
+225,Ravi Hair Oil Lite,Beauty,8860.0
+226,Saba Hair Oil Plus,Beauty,5100.0
+227,Bahar Moisturiser Max,Beauty,3510.0
+228,Ravi Hair Oil Pro,Beauty,6670.0
+229,Indus Lipstick Plus,Beauty,5090.0
+230,Ravi Face Wash Classic,Beauty,6750.0
+231,Rawal Hair Oil Lite,Beauty,3190.0
+232,Chenab Moisturiser Pro,Beauty,1470.0
+233,Chenab Face Wash Max,Beauty,4740.0
+234,Ravi Lipstick Classic,Beauty,2310.0
+235,Kohinoor Lipstick Classic,Beauty,8310.0
+236,Ravi Perfume Lite,Beauty,7910.0
+237,Saba Hair Oil Classic,Beauty,7350.0
+238,Saba Face Wash Classic,Beauty,6310.0
+239,Rawal Lipstick Classic,Beauty,4330.0
+240,Kohinoor Sunblock Lite,Beauty,8810.0
+241,Chenab Moisturiser Classic,Beauty,4740.0
+242,Sitara Hair Oil Lite,Beauty,1440.0
+243,Saba Sunblock Lite,Beauty,610.0
+244,Rawal Face Wash Pro,Beauty,7270.0
+245,Indus Face Wash Plus,Beauty,8870.0
+246,Bahar Moisturiser Pro,Beauty,6510.0
+247,Chenab Moisturiser Lite,Beauty,2460.0
+248,Ravi Hair Oil Classic,Beauty,1880.0
+249,Margalla Perfume Max,Beauty,8020.0
+250,Indus Hair Oil Pro,Beauty,5020.0
+251,Saba SQL Basics Max,Books,3180.0
+252,Margalla Islamic History Max,Books,1260.0
+253,Indus Urdu Novel Pro,Books,1220.0
+254,Margalla Cookbook Pro,Books,2760.0
+255,Rawal Urdu Novel Lite,Books,2990.0
+256,Ravi Urdu Novel Plus,Books,1180.0
+257,Chenab SQL Basics Classic,Books,2260.0
+258,Saba Cookbook Plus,Books,1090.0
+259,Saba Islamic History Max,Books,750.0
+260,Ravi Kids Storybook Classic,Books,1540.0
+261,Margalla Islamic History Plus,Books,1960.0
+262,Saba Kids Storybook Lite,Books,1070.0
+263,Noor Cookbook Plus,Books,1720.0
+264,Rawal Python Handbook Plus,Books,3020.0
+265,Chenab Python Handbook Lite,Books,990.0
+266,Chenab Urdu Novel Lite,Books,2540.0
+267,Bahar SQL Basics Lite,Books,2300.0
+268,Chenab SQL Basics Max,Books,2020.0
+269,Bahar Cookbook Lite,Books,2910.0
+270,Sitara Kids Storybook Plus,Books,840.0
+271,Noor Islamic History Classic,Books,2000.0
+272,Margalla Urdu Novel Max,Books,1040.0
+273,Chenab Cookbook Plus,Books,3110.0
+274,Indus Urdu Novel Pro,Books,2400.0
+275,Margalla Urdu Novel Plus,Books,1080.0
+276,Sitara Cookbook Pro,Books,1010.0
+277,Sitara Python Handbook Plus,Books,950.0
+278,Chenab Python Handbook Pro,Books,3030.0
+279,Sitara Islamic History Lite,Books,2870.0
+280,Noor Kids Storybook Classic,Books,2970.0
+281,Margalla Cookbook Max,Books,3500.0
+282,Chenab Kids Storybook Max,Books,930.0
+283,Sitara Python Handbook Plus,Books,2760.0
+284,Bahar Kids Storybook Plus,Books,2970.0
+285,Margalla Kids Storybook Classic,Books,2640.0
+286,Indus Urdu Novel Pro,Books,1600.0
+287,Margalla Python Handbook Pro,Books,860.0
+288,Indus Kids Storybook Pro,Books,2590.0
+289,Kohinoor Islamic History Plus,Books,1170.0
+290,Rawal Cookbook Pro,Books,1360.0
+291,Margalla Python Handbook Classic,Books,3450.0
+292,Saba SQL Basics Classic,Books,2220.0
+293,Bahar Urdu Novel Max,Books,3140.0
+294,Kohinoor Kids Storybook Classic,Books,2110.0
+295,Noor SQL Basics Pro,Books,1650.0
+296,Bahar Urdu Novel Max,Books,2000.0
+297,Noor Python Handbook Pro,Books,1230.0
+298,Margalla Islamic History Pro,Books,1680.0
+299,Rawal Cookbook Pro,Books,2500.0
+300,Chenab Islamic History Plus,Books,3160.0
